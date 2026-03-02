@@ -16,7 +16,6 @@ public class L_07 {
             }
         } 
             System.out.println(Arrays.toString(a));
-         
     }
     
 }
